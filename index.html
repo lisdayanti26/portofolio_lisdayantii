@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Lisdayanti | Guru TKJ &amp; Mahasiswa Sistem Informasi</title>
+<meta name="description" content="Portofolio Lisdayanti: Guru Produktif TKJ, mahasiswa S1 Sistem Informasi, pelatih lomba IT Network System Administrator dan Olimpiade Jaringan Mikrotik.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#menu" data-bs-offset="90" tabindex="0">
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<nav class="navbar navbar-expand-lg fixed-top" id="menu">
+  <div class="container">
+    <a class="navbar-brand" href="#home"><i class="bi bi-terminal-fill"></i> lisdayanti<span>.dev</span></a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu"><i class="bi bi-list"></i></button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Pengalaman</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Dokumentasi</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header id="home" class="hero">
+  <span class="chip c1">&lt;/&gt; code</span><span class="chip c2">192.168.10.1/24</span>
+  <span class="chip c3"><i class="devicon-flutter-plain"></i> flutter</span><span class="chip c4"><i class="bi bi-router"></i> mikrotik</span>
+  <h1 class="hero-title" aria-label="Portofolio">PORTOFOLIO</h1>
+  <img class="hero-photo" src="img/profil-cutout.png" alt="Foto formal Lisdayanti">
+  <p class="hero-left"><span class="mono">&gt; hello_world()</span><br>Aku <b>Lisdayanti</b></p>
+  <p class="hero-right">Guru TKJ <br>Mahasiswa Sistem Informasi</p>
+  <a href="#about" class="scroll-hint" aria-label="Gulir ke bawah"><i class="bi bi-arrow-down-circle-fill"></i></a>
+</header>
+
+<section id="about" class="section about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-md-5">
+        <div class="lanyard" id="lanyard" aria-hidden="true">
+          <div class="string"></div>
+          <div class="badge-card"><span class="hole"></span>
+            <img src="img/profil-formal-2.jpg" alt="Foto formal Lisdayanti">
+            <div class="badge-name">LISDAYANTI<small>Guru TKJ | Sistem Informasi</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-7">
+        <h2 class="title">Ringkasan</h2>
+        <p>Guru Produktif <b>Teknik Komputer dan Jaringan</b> sekaligus mahasiswa S1 <b>Sistem Informasi</b> (IPK sementara <b>3,69</b>) yang memadukan keahlian <b>administrasi jaringan</b>, <b>pengembangan aplikasi</b> (Flutter, PHP, Java), dan <b>pengelolaan data</b>.</p>
+        <p>Berpengalaman mengajar, melatih peserta lomba dari tingkat kabupaten hingga nasional, serta memimpin organisasi sebagai <b>Ketua OSIS</b>. Meraih <b>Juara Umum Jurusan TKJ</b> tiga tahun berturut-turut dan <b>Juara 1 IT Network System Administrator Kabupaten Lebak 2024</b>. Komunikatif, terstruktur, dan siap berkontribusi di bidang TI, jaringan, dan administrasi.</p>
+        <div class="stats">
+          <div><b>3,69</b><span>IPK sementara</span></div>
+          <div><b>3x</b><span>Juara Umum TKJ</span></div>
+          <div><b>#1</b><span>ITNSA Kab. Lebak 2024</span></div>
+          <div><b>2023-24</b><span>Ketua OSIS</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section alt">
+  <div class="container">
+    <h2 class="title text-center">Keahlian Teknis</h2>
+    <div class="filters" id="skillFilters"></div>
+    <div class="app-grid" id="skillGrid"></div>
+    <p class="soft"><span class="mono">soft_skills =</span> <span id="softSkills"></span></p>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <div class="container">
+    <h2 class="title text-center">Portfolio &amp; Proyek</h2>
+    <div class="row g-4" id="projectGrid"></div>
+    <div class="row justify-content-center mt-5">
+      <div class="col-md-6 col-lg-4">
+        <div class="phone" aria-label="Aplikasi kalkulator subnet CIDR">
+          <div class="phone-bar">Kalkulator CIDR</div>
+          <label for="ip">Alamat IP</label>
+          <input id="ip" value="192.168.10.37" inputmode="decimal">
+          <label for="cidr">Prefix: /<output id="cidrOut">26</output></label>
+          <input id="cidr" type="range" min="8" max="30" value="26">
+          <dl id="cidrRes"></dl>
+        </div>
+        <p class="text-center small mt-2">Aplikasi mini buatanku: hitung subnet dari pengalamatan IP &amp; CIDR.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section alt">
+  <div class="container">
+    <h2 class="title text-center">Pengalaman, Pendidikan &amp; Prestasi</h2>
+    <div class="filters" id="expFilters"></div>
+    <ol class="timeline" id="timeline"></ol>
+  </div>
+</section>
+
+<section id="gallery" class="section">
+  <div class="container">
+    <h2 class="title text-center">Dokumentasi Kegiatan</h2>
+    <div class="filters" id="galFilters"></div>
+    <div class="row g-3" id="galGrid"></div>
+  </div>
+</section>
+
+<section id="contact" class="section alt">
+  <div class="container">
+    <h2 class="title text-center">Yuk, Terhubung!</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-5">
+        <a class="contact-link" href="mailto:elislisdayanti656@gmail.com"><i class="bi bi-envelope-heart-fill"></i> elislisdayanti656@gmail.com</a>
+        <a class="contact-link" href="https://instagram.com/lsdaaynti" target="_blank" rel="noopener"><i class="bi bi-instagram"></i> @lsdaaynti</a>
+        <a class="contact-link" href="https://www.linkedin.com/search/results/people/?keywords=Lisda%20Yanti" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> Lisda Yanti</a>
+      </div>
+      <div class="col-md-6">
+        <form id="contactForm" class="form-card">
+          <input class="form-control" id="fName" placeholder="Nama kamu" required>
+          <input class="form-control" id="fMail" type="email" placeholder="Email kamu" required>
+          <textarea class="form-control" id="fMsg" rows="4" placeholder="Tulis pesan..." required></textarea>
+          <button class="btn-cute" type="submit"><i class="bi bi-send-fill"></i> Kirim Pesan</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="mono">&copy; 2026 Lisdayanti | Guru TKJ &amp; Mahasiswa Sistem Informasi</p>
+  <a href="#home" class="top-link"><i class="bi bi-arrow-up-circle-fill"></i> Kembali ke atas</a>
+</footer>
+
+<div class="modal fade" id="lightbox" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content">
+    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+    <img id="lbImg" class="img-fluid" alt=""><p id="lbCap"></p>
+  </div></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
